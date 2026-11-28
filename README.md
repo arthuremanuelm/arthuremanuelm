@@ -31,7 +31,7 @@ Sistema para aquisição, armazenamento, visualização e controle de dados indu
 - Inteligência artificial local
 - Intertravamentos e segurança operacional
 
-> O repositório público completo do Automazoon será disponibilizado em breve.
+> Repositório público: [arthuremanuelm/automazoon-iiot](https://github.com/arthuremanuelm/automazoon-iiot)
 
 ## Áreas de interesse
 
