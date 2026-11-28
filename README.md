@@ -1,10 +1,47 @@
-- 👋 Hi, I’m Arthur Emanuel Martins 
-- 👀 I’m interested in programação e hacking pentest
-- 🌱 I’m currently learning programação e hacking pentest
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Olá, eu sou Arthur Emanuel Martins! 👋
 
-<!---
-10o9npl210/10o9npl210 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Sou estudante de **Automação Industrial**, interessado no desenvolvimento de soluções que conectam máquinas, sensores, CLPs e sistemas de informação.
+
+Atualmente estou desenvolvendo o **Automazoon**, um projeto de IIoT voltado ao monitoramento e controle de uma bancada industrial.
+
+## Tecnologias e ferramentas
+
+- Siemens S7-1200 e TIA Portal
+- Node-RED
+- MQTT e Mosquitto
+- InfluxDB
+- Grafana
+- JavaScript, HTML e CSS
+- Redes industriais e sensores
+- Integração de inteligência artificial local
+
+## Projeto em destaque
+
+### Automazoon — Plataforma IIoT
+
+Sistema para aquisição, armazenamento, visualização e controle de dados industriais, integrando:
+
+- CLP Siemens S7-1200
+- Sensores industriais
+- Node-RED
+- MQTT
+- InfluxDB
+- Grafana
+- Aplicativo web/mobile
+- Inteligência artificial local
+- Intertravamentos e segurança operacional
+
+> O repositório público completo do Automazoon será disponibilizado em breve.
+
+## Áreas de interesse
+
+- Automação Industrial
+- IIoT
+- Sistemas supervisórios
+- CLPs e redes industriais
+- Monitoramento de processos
+- Desenvolvimento de aplicações industriais
+
+---
+
+Desenvolvendo projetos que aproximam a automação industrial da tecnologia da informação.
